@@ -1,0 +1,222 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "portfolio": "Portfolio",
+    "contact": "Contact",
+    "language": "العربية"
+  },
+  "hero": {
+    "title": "Innovative Software Solutions",
+    "subtitle": "Transforming Ideas into Digital Reality",
+    "description": "At Bdaya.tech, we specialize in creating cutting-edge software solutions that drive business growth and digital transformation. From web development to AI integration, we deliver excellence in every project.",
+    "cta": {
+      "primary": "Get Started",
+      "secondary": "Learn More"
+    },
+    "features": {
+      "development": "Development",
+      "performance": "Performance",
+      "global": "Global"
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive technology solutions tailored to your business needs",
+    "cloud_solutions": "Cloud Solutions",
+    "cloud_solutions_desc": "Scalable and secure cloud infrastructure for your business growth",
+    "web_development": "Web Development",
+    "web_development_desc": "Modern and responsive websites built with cutting-edge technologies",
+    "mobile_development": "Mobile Development",
+    "mobile_development_desc": "Native and cross-platform mobile applications for iOS and Android",
+    "mobile_apps": "Mobile Apps",
+    "mobile_apps_desc": "Native and cross-platform mobile applications for iOS and Android",
+    "ai_solutions": "AI Solutions",
+    "ai_solutions_desc": "Intelligent automation and machine learning solutions for your business",
+    "learn_more": "Learn More",
+    "cta_text": "Ready to transform your business with our innovative solutions?",
+    "cta_button": "Get Started Today",
+    "features": {
+      "scalable_infrastructure": "Scalable Infrastructure",
+      "secure_hosting": "Secure Hosting",
+      "backup_solutions": "Backup Solutions",
+      "responsive_design": "Responsive Design",
+      "seo_optimization": "SEO Optimization",
+      "performance_optimization": "Performance Optimization",
+      "ios_development": "iOS Development",
+      "android_development": "Android Development",
+      "cross_platform": "Cross Platform",
+      "native_performance": "Native Performance",
+      "user_friendly": "User Friendly",
+      "modern_frameworks": "Modern Frameworks",
+      "machine_learning": "Machine Learning",
+      "automation": "Automation",
+      "data_analysis": "Data Analysis"
+    }
+  },
+  "advantages": {
+    "title": "Why Choose Us",
+    "subtitle": "Discover what makes us the perfect partner for your digital transformation journey",
+    "fast_delivery": "Fast Delivery",
+    "fast_delivery_desc": "We deliver high-quality solutions within tight deadlines, ensuring your projects launch on time without compromising quality.",
+    "security": "Top Security",
+    "security_desc": "Your data and applications are protected with enterprise-grade security measures and industry best practices.",
+    "expert_team": "Expert Team",
+    "expert_team_desc": "Our skilled developers and designers bring years of experience to create innovative solutions tailored to your needs.",
+    "quality": "Premium Quality",
+    "quality_desc": "We maintain the highest standards in every project, ensuring robust, scalable, and maintainable solutions.",
+    "performance": "High Performance",
+    "performance_desc": "Our optimized solutions deliver exceptional speed and efficiency, providing superior user experiences.",
+    "support": "24/7 Support",
+    "support_desc": "Round-the-clock technical support ensures your systems run smoothly and issues are resolved quickly.",
+    "stats": {
+      "projects": "Projects Completed",
+      "satisfaction": "Client Satisfaction",
+      "years": "Years of Experience",
+      "support": "24/7 Support"
+    },
+    "success_rate": "Success Rate",
+    "speed_improvement": "Speed Improvement",
+    "support_availability": "Support Availability"
+  },
+  "portfolio": {
+    "title": "Our Portfolio",
+    "subtitle": "Showcasing our latest projects and innovations",
+    "view_project": "View Project",
+    "live_demo": "Live Demo",
+    "source_code": "Source Code",
+    "ecommerce_platform": "E-commerce Platform",
+    "ecommerce_platform_desc": "A modern e-commerce platform with advanced features and seamless user experience",
+    "mobile_banking_app": "Mobile Banking App",
+    "mobile_banking_app_desc": "Secure and intuitive mobile banking application with comprehensive financial features",
+    "ai_chatbot": "AI Chatbot",
+    "ai_chatbot_desc": "Intelligent chatbot powered by machine learning for enhanced customer support",
+    "cloud_dashboard": "Cloud Dashboard",
+    "cloud_dashboard_desc": "Comprehensive cloud management dashboard with real-time monitoring and analytics",
+    "portfolio_website": "Portfolio Website",
+    "portfolio_website_desc": "Creative portfolio website showcasing modern design and smooth animations",
+    "fitness_tracker": "Fitness Tracker",
+    "fitness_tracker_desc": "Mobile fitness tracking app with health monitoring and workout planning features",
+    "categories": {
+      "all": "All Projects",
+      "web": "Web Development",
+      "mobile": "Mobile Apps",
+      "ai": "AI Solutions",
+      "cloud": "Cloud Solutions"
+    },
+    "cta": {
+      "title": "Ready to Start Your Project?",
+      "description": "Let's work together to bring your vision to life with cutting-edge technology and innovative solutions.",
+      "button": "Start Your Project"
+    }
+  },
+  "testimonials": {
+    "title": "Client Testimonials",
+    "subtitle": "What Our Clients Say"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Ready to start your next project? Contact us today!",
+    "email": "info@bdaya.tech",
+    "phone": "+966 50 123 4567",
+    "address": "Riyadh, Saudi Arabia",
+    "form": {
+      "title": "Send us a message",
+      "name": "Full Name",
+      "name_placeholder": "Enter your full name",
+      "email": "Email Address",
+      "email_placeholder": "Enter your email address",
+      "phone": "Phone Number",
+      "phone_placeholder": "Enter your phone number",
+      "subject": "Subject",
+      "subject_placeholder": "What is this about?",
+      "message": "Message",
+      "message_placeholder": "Tell us about your project...",
+      "send": "Send Message",
+      "sending": "Sending...",
+      "success_title": "Message Sent!",
+      "success_message": "Thank you for your message. We'll get back to you soon.",
+      "errors": {
+        "name_required": "Name is required",
+        "email_required": "Email is required",
+        "email_invalid": "Please enter a valid email address",
+        "subject_required": "Subject is required",
+        "message_required": "Message is required"
+      }
+    },
+    "info": {
+      "title": "Contact Information",
+      "description": "We're here to help you bring your ideas to life. Reach out to us through any of the following channels.",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "hours": "Business Hours",
+      "address_value": "Riyadh, Saudi Arabia",
+      "hours_value": "Sun - Thu: 9:00 AM - 6:00 PM"
+    },
+    "social": {
+      "title": "Follow Us"
+    }
+  },
+  "footer": {
+    "company": "Bdaya.tech",
+    "description": "Leading technology solutions provider",
+    "rights": "All rights reserved",
+    "company_description": "We are a leading technology company specializing in innovative digital solutions that help businesses grow and succeed in the digital age.",
+    "services": "Services",
+    "company": "Company",
+    "support": "Support",
+    "follow_us": "Follow Us",
+    "address": "Riyadh, Saudi Arabia",
+    "copyright": "© {year} Bdaya.tech.",
+    "made_with_love": "Made with love in Saudi Arabia",
+    "privacy_policy": "Privacy Policy",
+    "terms_of_service": "Terms of Service",
+    "links": {
+      "web_development": "Web Development",
+      "mobile_apps": "Mobile Apps",
+      "cloud_solutions": "Cloud Solutions",
+      "ai_solutions": "AI Solutions",
+      "about": "About Us",
+      "portfolio": "Portfolio",
+      "testimonials": "Testimonials",
+      "contact": "Contact",
+      "documentation": "Documentation",
+      "help_center": "Help Center",
+      "privacy_policy": "Privacy Policy",
+      "terms_of_service": "Terms of Service"
+    },
+    "newsletter": {
+      "title": "Newsletter",
+      "description": "Subscribe to get the latest updates and news.",
+      "placeholder": "Enter your email"
+    }
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "subtitle": "Hear from our satisfied clients about their experience working with us",
+    "client_1_name": "Ahmed Al-Rashid",
+    "client_1_position": "CEO",
+    "client_1_company": "TechVision Solutions",
+    "client_1_content": "Bdaya Tech transformed our digital presence completely. Their innovative approach and attention to detail exceeded our expectations. The team delivered a cutting-edge solution that boosted our efficiency by 300%.",
+    "client_2_name": "Sarah Johnson",
+    "client_2_position": "CTO",
+    "client_2_company": "InnovateCorp",
+    "client_2_content": "Working with Bdaya Tech was a game-changer for our startup. They understood our vision and delivered a scalable platform that grew with our business. Their technical expertise is unmatched.",
+    "client_3_name": "Omar Hassan",
+    "client_3_position": "Founder",
+    "client_3_company": "Digital Dynamics",
+    "client_3_content": "The AI solutions provided by Bdaya Tech revolutionized our operations. Their team's dedication and innovative thinking helped us achieve results we never thought possible.",
+    "client_4_name": "Maria Rodriguez",
+    "client_4_position": "Director of Operations",
+    "client_4_company": "Global Enterprises",
+    "client_4_content": "Bdaya Tech's cloud infrastructure solutions provided us with the reliability and scalability we needed. Their 24/7 support ensures our systems run smoothly at all times.",
+    "stats": {
+      "clients": "Happy Clients",
+      "satisfaction": "Satisfaction Rate",
+      "projects": "Projects Completed",
+      "support": "Support"
+    }
+  }
+}
